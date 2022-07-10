@@ -1,5 +1,16 @@
+Work in Progress
 ### Network Configuration
+![network config](https://i.imgur.com/6RN94e6.png)
 
 ### DNS Configuration
 
+`apt install bind9`
+
+Config for `/etc/bind/named.conf.options`
+
+![](https://i.imgur.com/IroOVVM.png)
+
 ### DHCP Configuration
+
+`apt install isc-dhcp-server`
+
