@@ -35,3 +35,6 @@ The firewall used is nftables, which is used instead of the common iptables.
 This will start the nftables service. The rules for nftables can be edited at the location `/etc/nftables.conf` with the text editor of your choice.
 
 The following addition to that file will enable network address translation and masquerading. 
+
+![nftables](https://i.imgur.com/adAEapA.png)
+
