@@ -14,3 +14,5 @@ Config for `/etc/bind/named.conf.options`
 
 `apt install isc-dhcp-server`
 
+![dhcp configurations](https://user-images.githubusercontent.com/55063643/178313710-8265e164-2557-4581-a7e9-6d977024e343.PNG)
+
