@@ -2,9 +2,9 @@ Wazuh
 
 Installing Wazuh using the Wazuh assistant requires you to download the following resources from Wazuh. Put them in their own directory for you to work with them in.
 
-curl -sO https://packages.wazuh.com/4.3/wazuh-certs-tool.sh
+`curl -sO https://packages.wazuh.com/4.3/wazuh-certs-tool.sh`
 
-curl -sO https://packages.wazuh.com/4.3/config.yml
+`curl -sO https://packages.wazuh.com/4.3/config.yml`
 
 Edit the Wazuh config.yml file to match the needs for your environment. In this case all attributes of the Wazuh Managing Server will be held on one system.
 ![wazuhubuntuconfig](https://user-images.githubusercontent.com/55063643/178472223-67dc6cc2-ba4f-4395-89c3-7a49cc041ebc.PNG)
