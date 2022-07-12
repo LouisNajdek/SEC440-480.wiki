@@ -21,8 +21,14 @@ After creating the indexer, initialize the cluster.
 
 `bash wazuh-install.sh --start-cluster`
 
-
+Then install the Wazuh server
 `bash wazuh-install.sh --wazuh-server node-name`
-
+Then install the Wazuh dashboard
 `bash wazuh-install.sh --wazuh-dashboard node-name`
+
+After you install the Wazuh dashboard, you will be able to access the credentials for Wazuh by printing them with the following command
+
+`tar -O -xvf wazuh-install-files.tar wazuh-install-files/wazuh-passwords.txt`
+
+
 ![wazuhubuntu](https://user-images.githubusercontent.com/55063643/178472073-73d688ff-3d32-4ca6-8b8a-3cee5a88aa2c.PNG)
