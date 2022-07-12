@@ -17,6 +17,11 @@ Then, install the services with the following commands. (Substitute "node-name" 
 
 `bash wazuh-install.sh --wazuh-indexer node-name`
 
+After creating the indexer, initialize the cluster.
+
+`bash wazuh-install.sh --start-cluster`
+
+
 `bash wazuh-install.sh --wazuh-server node-name`
 
 `bash wazuh-install.sh --wazuh-dashboard node-name`
