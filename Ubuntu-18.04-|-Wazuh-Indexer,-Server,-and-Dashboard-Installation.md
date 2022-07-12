@@ -30,5 +30,7 @@ After you install the Wazuh dashboard, you will be able to access the credential
 
 `tar -O -xvf wazuh-install-files.tar wazuh-install-files/wazuh-passwords.txt`
 
+Your Wazuh dashboard can now be accessed at 
 
+`https://(server_ip)`
 ![wazuhubuntu](https://user-images.githubusercontent.com/55063643/178472073-73d688ff-3d32-4ca6-8b8a-3cee5a88aa2c.PNG)
