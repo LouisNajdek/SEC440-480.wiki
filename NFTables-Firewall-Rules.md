@@ -1,4 +1,8 @@
+### Current firewall To_Do
 
+Allow Samba through
+
+Allow Wazuh agent connections (1514, 1515)
 ## Present Firewall Config
 
 ![image](https://user-images.githubusercontent.com/55063643/182646313-80c282a1-1a89-40ed-9225-fae969d84ab9.png)
