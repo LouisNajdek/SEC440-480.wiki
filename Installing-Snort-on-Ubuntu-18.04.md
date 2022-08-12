@@ -53,6 +53,65 @@ Create a symbolic link for snort on the system
 
 `sudo ln -s /usr/local/bin/snort /usr/sbin/snort`
 
+### Creating unprivileged user and folders
+
+Create a group for snort and a user
+
+`sudo groupadd snort`
+
+`sudo useradd snort -r -s /sbin/nologin -c SNORT_IDS -g snort`
+
+Create the directories for snorts folder structure
+
+`sudo mkdir -p /etc/snort/rules`
+
+`sudo mkdir /var/log/snort`
+
+`sudo mkdir /usr/local/lib/snort_dynamicrules`
+
+Set the permissions for these directories
+
+`sudo chmod -R 5775 /etc/snort`
+
+`sudo chmod -R 5775 /var/log/snort`
+
+`sudo chmod -R 5775 /usr/local/lib/snort_dynamicrules`
+
+`sudo chown -R snort:snort /etc/snort`
+
+`sudo chown -R snort:snort /var/log/snort`
+
+`sudo chown -R snort:snort /usr/local/lib/snort_dynamicrules`
+
+Create the files for whitelists, blacklists, and the local rules. This is done with the Touch command
+
+`sudo touch /etc/snort/rules/white_list.rules`
+
+`sudo touch /etc/snort/rules/black_list.rules`
+
+`sudo touch /etc/snort/rules/local.rules`
+
+Copy the configuration files from the download folder to the main folder
+
+`sudo cp ~/snort_src/snort-2.9.20/etc/*.conf* /etc/snort`
+
+`sudo cp ~/snort_src/snort-2.9.20/etc/*.map /etc/snort`
+
+### Download rules
+
+For our testing purposes, we will be downloading community rules. You may be interested in registering with snort and using registered rules.
+
+Download the rules, extract then copy them to the main folder.
+
+`wget https://www.snort.org/rules/community -O ~/community.tar.gz`
+
+`sudo tar -xvf ~/community.tar.gz -C ~/`
+
+`sudo cp ~/community-rules/* /etc/snort/rules`
+
+### Configure snort.conf
+
+This file is located at /etc/snort/snort.conf, utilize your favorite text editor to make the following changes. You will need to change IP settings to that of your own network.
 ![image](https://user-images.githubusercontent.com/55063643/184315431-2357a365-480e-4094-9058-565e030f4bfc.png)
 ![image](https://user-images.githubusercontent.com/55063643/184315871-651575dd-6746-43a5-98b5-6dc16a78189e.png)
 ![image](https://user-images.githubusercontent.com/55063643/184315904-e8e512b9-c7d9-4c51-b03a-8905ff66ba1f.png)
