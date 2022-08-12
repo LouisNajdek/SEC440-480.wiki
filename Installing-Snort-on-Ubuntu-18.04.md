@@ -117,7 +117,29 @@ This file is located at /etc/snort/snort.conf, utilize your favorite text editor
 ![image](https://user-images.githubusercontent.com/55063643/184315904-e8e512b9-c7d9-4c51-b03a-8905ff66ba1f.png)
 ![image](https://user-images.githubusercontent.com/55063643/184316587-e995f78f-33f2-4d97-8c72-130f780cef46.png)
 ![image](https://user-images.githubusercontent.com/55063643/184318475-50ad4b96-2202-487a-acea-3cce9acc2233.png)
+
+### Perform test initilization
+
+This can be done with the command
+
+`sudo snort -T -c /etc/snort/snort.conf`
+
 ![image](https://user-images.githubusercontent.com/55063643/184318231-fdf2a620-1135-4d78-a1f2-b652292c230f.png)
+
+### Making a local rule for testing
+
+Edit the local rule file to add the following test rule. We will be testing detecting pings.
+`sudo nano /etc/snort/rules/local.rules`
 ![image](https://user-images.githubusercontent.com/55063643/184319152-312d4884-1e75-4405-bd3f-21616c9add2d.png)
+
+Run snort from the command line
+`sudo snort -A console -i YOUR_ADAPTER_HERE(example: eth0) -u snort -g snort -c /etc/snort/snort.conf`
 ![image](https://user-images.githubusercontent.com/55063643/184319496-49c372d5-ffe2-4f5f-bbf9-21febbe2d157.png)
+
+### Setting snort to run in the background
+
+Edit the following file to configure snort to run in the background.
+
+`sudo nano /lib/systemd/system/snort.service`
+
 ![image](https://user-images.githubusercontent.com/55063643/184320507-7ef8ff24-111c-40bb-a936-5c03d8c16930.png)
