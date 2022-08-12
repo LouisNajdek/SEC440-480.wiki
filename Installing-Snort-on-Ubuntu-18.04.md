@@ -134,6 +134,9 @@ Edit the local rule file to add the following test rule. We will be testing dete
 
 Run snort from the command line
 `sudo snort -A console -i YOUR_ADAPTER_HERE(example: eth0) -u snort -g snort -c /etc/snort/snort.conf`
+
+This is an example of testing on the project network, where DebianWazuh is pinging the Ubuntu system.
+
 ![image](https://user-images.githubusercontent.com/55063643/184319496-49c372d5-ffe2-4f5f-bbf9-21febbe2d157.png)
 
 ### Setting snort to run in the background
