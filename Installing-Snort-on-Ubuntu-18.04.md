@@ -6,16 +6,21 @@ Install the following packages:
 
 ### Installing Snort from Source Code
 
+Create directories for the snort source code installation
 `mkdir ~/snort_src && cd ~/snort_src`
 
+Install the tar ball available from the snort website for the snort daq package
 `wget https://www.snort.org/downloads/snort/daq-2.0.7.tar.gz`
 
+Extract
 `tar -xvzf daq-2.0.7.tar.gz`
 
 `cd daq-2.0.7`
 
+This command will autoreconfigure the daq packages
 `autoreconf -f -i`
 
+Compile the program with make and install the program
 `./configure && make && sudo make install`
 
 `cd ~/snort_src`
@@ -26,14 +31,27 @@ https://www.snort.org/downloads
 
 ![image](https://user-images.githubusercontent.com/55063643/184321389-84637116-aac7-436c-80dc-5ef5260a8e86.png)
 
-
+Here is the version we will be using for this demonstration
 `wget https://www.snort.org/downloads/snort/snort-2.9.20.tar.gz`
 
+Extract
 `tar -xvzf snort-2.9.20.tar.gz`
 
 `cd snort-2.9.20`
 
+Configure with sourcefire enabled, make and install the program.
+
 `./configure --enable-sourcefire && make && sudo make install`
+
+### Configure Snort to run in Network Intrusion Detection System Mode
+
+Update the shared libraries
+
+`sudo ldconfig`
+
+Create a symbolic link for snort on the system
+
+`sudo ln -s /usr/local/bin/snort /usr/sbin/snort`
 
 ![image](https://user-images.githubusercontent.com/55063643/184315431-2357a365-480e-4094-9058-565e030f4bfc.png)
 ![image](https://user-images.githubusercontent.com/55063643/184315871-651575dd-6746-43a5-98b5-6dc16a78189e.png)
